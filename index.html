@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Privacy Policy — Lumina Reader</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; max-width: 780px; margin: 0 auto; padding: 40px 20px 80px; line-height: 1.6; color: #1f1f1f; background: #fdfcf9; }
+  h1 { font-size: 1.9em; margin-bottom: 4px; }
+  .updated { color: #666; font-size: 0.9em; margin-bottom: 32px; }
+  h2 { font-size: 1.25em; margin-top: 2.2em; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  h3 { font-size: 1.05em; margin-top: 1.4em; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 0.92em; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f2f0ea; }
+  code { background: #f2f0ea; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+  a { color: #6b4f2a; }
+  .contact { background: #f2f0ea; padding: 16px 20px; border-radius: 6px; margin-top: 8px; }
+  ul { margin-top: 6px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy for Lumina Reader</h1>
+<p class="updated">Last updated: [July 10, 2026]</p>
+
+<p>Lumina Reader ("the app", "we", "our") is an ebook reader developed by [KigInfotech]. This policy explains what data the app accesses, what it does with it, and what choices you have. We built Lumina Reader to keep as much as possible on your device, and this policy reflects that.</p>
+
+<h2>1. Summary</h2>
+<ul>
+  <li>Your books, reading progress, highlights, notes, and bookmarks are stored <strong>locally on your device</strong> by default.</li>
+  <li>We do not require an account and do not collect your name, email, or contact list.</li>
+  <li>Some features you can optionally turn on — cloud translation, reading-progress sync, OPDS library catalogs — send data to <strong>third-party or self-hosted services that you configure yourself</strong>, using credentials you provide.</li>
+  <li>We use Unity Ads to show ads to free-tier users, and Google Play Billing to process the optional one-time "Pro" purchase.</li>
+</ul>
+
+<h2>2. Data Stored Only On Your Device</h2>
+<p>The following stays on your device and is not transmitted anywhere unless you explicitly enable a feature in Section 3:</p>
+<ul>
+  <li>Ebook files you import (EPUB, etc.) and their metadata</li>
+  <li>Reading position, highlights, bookmarks, and notes</li>
+  <li>App preferences and settings</li>
+  <li>Any API keys or credentials you enter (see Section 3) — these are stored using Android's <code>EncryptedSharedPreferences</code>, backed by the Android Keystore (AES-256), and are never written to our servers because we don't operate any servers that receive them.</li>
+</ul>
+
+<h2>3. Optional Features That Send Data Off-Device</h2>
+<p>These features are off by default or require you to supply your own credentials/server address. If you don't set them up, no data is sent for that feature.</p>
+
+<table>
+<tr><th>Feature</th><th>What's sent</th><th>Where it goes</th><th>Under whose control</th></tr>
+<tr>
+  <td>Cloud translation (DeepL / Microsoft Translator / Google Gemini / LibreTranslate)</td>
+  <td>The text you choose to translate, plus your own API key</td>
+  <td>The translation provider you select (DeepL, Microsoft, Google, or a LibreTranslate instance)</td>
+  <td>You — you supply your own API key and choose whether to use this feature at all. An on-device translation mode (ONNX / ML Kit) is also available and sends nothing off-device.</td>
+</tr>
+<tr>
+  <td>Reading-progress sync (KOSync-compatible)</td>
+  <td>Reading position and an Android device identifier</td>
+  <td>The sync server URL you enter (typically a self-hosted or third-party KOSync server)</td>
+  <td>You — this is entirely optional and points at a server of your choosing.</td>
+</tr>
+<tr>
+  <td>OPDS catalog browsing</td>
+  <td>Requests to the catalog URL you add; optional username/password for that catalog, sent via standard HTTP Basic Auth</td>
+  <td>The OPDS catalog server you add (e.g. your library, Project Gutenberg mirrors, or a personal server)</td>
+  <td>You — you choose which catalogs to add.</td>
+</tr>
+</table>
+
+<h2>4. Advertising</h2>
+<p>Free-tier users may be shown ads served through Unity Ads (Unity Technologies). Unity's ad SDK may collect device and advertising identifiers to serve and measure ads; see <a href="https://unity.com/legal/privacy-policy" target="_blank">Unity's Privacy Policy</a> for details on what Unity itself collects. You can remove ads permanently via the one-time "Pro" purchase described below.</p>
+
+<h2>5. Purchases</h2>
+<p>The optional "Pro" upgrade is processed entirely through Google Play Billing. We receive confirmation that a purchase was completed so the app can unlock Pro features; we do not receive your payment details (card numbers, etc.) — those are handled by Google Play. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> for how Google Play handles payment data.</p>
+
+<h2>6. Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Why the app requests it</th></tr>
+<tr><td>Storage (scoped, Android 12 and below only)</td><td>To let you import ebook files from your device storage</td></tr>
+<tr><td>Internet / network state</td><td>Required for the optional features in Section 3, and to load ads</td></tr>
+<tr><td>Foreground service / wake lock</td><td>So text-to-speech playback can continue while your screen is off or the app is in the background, like a music player</td></tr>
+</table>
+<p>Lumina Reader does not request camera, microphone, location, or contacts permissions.</p>
+
+<h2>7. Data Deletion</h2>
+<p>Because your reading data lives on your device, you can delete it at any time by clearing the app's data/storage in Android Settings, or by uninstalling the app. If you've configured a self-hosted sync or OPDS server, deleting data from that server is managed through that server directly, since we don't have access to it.</p>
+
+<h2>8. Children's Privacy</h2>
+<p>Lumina Reader is not directed at children under 13 (or the relevant age of digital consent in your country) and we do not knowingly collect personal information from children.</p>
+
+<h2>9. Changes to This Policy</h2>
+<p>If we make material changes to this policy, we'll update the "Last updated" date above. Continued use of the app after changes means you accept the updated policy.</p>
+
+<h2>10. Contact</h2>
+<div class="contact">
+  <p>Questions about this policy or your data? Contact:</p>
+  <p><strong>[Kishore Kumar]</strong><br>
+  Email: <a href="mailto:you@example.com">[kishorepsyc@example.com]</a></p>
+</div>
+
+</body>
+</html>
